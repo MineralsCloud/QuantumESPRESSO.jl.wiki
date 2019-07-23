@@ -2,4 +2,4 @@ Welcome to the `QuantumESPRESSO` wiki!
 
 ## TOC
 
-- [Contribution guide](Contribution guide.md)
+- [Contribution guide](https://github.com/MineralsCloud/QuantumESPRESSO.jl/wiki/Contribution-guide)
