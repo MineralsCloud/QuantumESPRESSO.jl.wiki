@@ -1,1 +1,1 @@
-Welcome to the QuantumESPRESSO.jl wiki!
+Welcome to the `QuantumESPRESSO` wiki!
