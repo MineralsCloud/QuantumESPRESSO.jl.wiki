@@ -1,3 +1,5 @@
 Welcome to the `QuantumESPRESSO` wiki!
 
-[TOC]
+## TOC
+
+- [Contribution guide](Contribution guide.md)
