@@ -3,7 +3,5 @@ It is easy to come across some methods used by several modules, especially the `
 When using, write like this
 ```julia
 using QuantumESPRESSO
-using QuantumESPRESSO.Namelists
-using QuantumESPRESSO.Cards
 ```
-Note to load `QuantumESPRESSO` first.
+Then all extended `name` methods will be loaded.
