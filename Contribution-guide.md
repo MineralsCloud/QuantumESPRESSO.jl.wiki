@@ -1,5 +1,3 @@
-# Contribution guide
-
 [TOC]
 
 ## Global generic API used by multiple modules
