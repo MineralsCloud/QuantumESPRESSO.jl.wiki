@@ -9,3 +9,8 @@ When using, write like this
 using QuantumESPRESSO
 ```
 Then all extended `name` methods will be loaded.
+
+## Tips
+### Match one `Namelist`'s entry
+
+Use the regular expression `\s*([\w\d]+)(\(.*\))?\s*=\s*([^,\n]*)`.
